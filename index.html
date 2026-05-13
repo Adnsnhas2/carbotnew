@@ -1,0 +1,105 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareBot | روبوت الرعاية الذكي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="robot-stage" aria-label="واجهة CareBot التفاعلية">
+        <div class="top-bar">
+          <div>
+            <p class="eyebrow">مسابقة HCI</p>
+            <h1>CareBot</h1>
+          </div>
+          <div class="status-pill" id="statusPill">
+            <span class="pulse"></span>
+            جاهز للتحدث
+          </div>
+        </div>
+
+        <div class="stage-grid">
+          <div class="robot-panel">
+            <div class="halo"></div>
+            <div class="robot" id="robot">
+              <div class="head">
+                <div class="face-screen">
+                  <div class="eye left"></div>
+                  <div class="eye right"></div>
+                  <div class="mouth" id="mouth"></div>
+                </div>
+                <div class="ear left-ear"></div>
+                <div class="ear right-ear"></div>
+              </div>
+              <div class="neck"></div>
+              <div class="body">
+                <div class="chest-screen">
+                  <span>نبض</span>
+                  <strong id="heartRate">74</strong>
+                  <small>bpm</small>
+                </div>
+                <div class="arm left-arm"></div>
+                <div class="arm right-arm"></div>
+              </div>
+              <div class="base"></div>
+            </div>
+          </div>
+
+          <div class="interaction-panel">
+            <div class="care-card">
+              <p class="card-label" id="modeLabel">رد CareBot الذكي</p>
+              <p class="answer" id="answerText">مرحبًا، أنا CareBot. اسألني عن فكرة المشروع، الهدف، المستشعرات، أو كيف أتعامل مع الطوارئ.</p>
+            </div>
+
+            <div class="controls">
+              <button class="mic-button" id="micButton" type="button" aria-label="تحدث مع CareBot">
+                <span class="mic-icon"></span>
+              </button>
+              <button class="tool-button" id="speakButton" type="button">إعادة الصوت</button>
+              <button class="tool-button secondary" id="demoButton" type="button">سيناريو طارئ</button>
+            </div>
+
+            <form class="ask-box" id="askForm">
+              <input id="questionInput" type="text" placeholder="اكتب سؤال الحكام هنا..." autocomplete="off" />
+              <button type="submit">اسأل</button>
+            </form>
+
+            <div class="quick-questions" aria-label="أسئلة سريعة">
+              <button type="button" data-question="ما فكرة مشروع CareBot؟">الفكرة</button>
+              <button type="button" data-question="ليش المشروع مرتبط بالـ HCI؟">HCI</button>
+              <button type="button" data-question="ماذا يحدث إذا سقط المريض؟">السقوط</button>
+              <button type="button" data-question="ما المستشعرات الموجودة؟">المستشعرات</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="info-rail" aria-label="معلومات المشروع">
+        <div class="metric">
+          <span>السكر</span>
+          <strong>مراقبة</strong>
+        </div>
+        <div class="metric">
+          <span>الضغط</span>
+          <strong>تنبيه</strong>
+        </div>
+        <div class="metric">
+          <span>السقوط</span>
+          <strong>استجابة</strong>
+        </div>
+        <div class="metric">
+          <span>الأهل</span>
+          <strong>إشعار</strong>
+        </div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
